@@ -1,6 +1,6 @@
 # EEG-EMG-analytics
 
-This repository contains a set of Matlab scripts to process EEG and EMG signals (filtering, feature extraction, spectral analysis).
+This repository contains a set of Matlab scripts to process EEG and EMG signals (feature extraction, spectral analysis).
 
 
 You can extract the most common expert features from your EEG or EMG signal, both in the time and in the frequency domain.
